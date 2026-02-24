@@ -1,0 +1,18 @@
+{
+  "contacts": [
+    {
+      "id": "1",
+      "name": "محمد",
+      "email": "mohammad.1388@gmail.com",
+      "job": "برنامه‌نویس",
+      "phone": "09123456789"
+    },
+    {
+      "id": "2",
+      "name": "سهراب",
+      "email": "sohrab.rezabakhsh@gmail.com",
+      "job": "طراح UI/UX",
+      "phone": "09301234567"
+    }
+  ]
+}
